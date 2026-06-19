@@ -1,0 +1,262 @@
+[
+  {
+    "title": "3 Heroines",
+    "description": "Three Indonesian women break records by becoming the first of their nation to medal in archery at the Seoul Olympics in the summer of 1988.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "teens",
+      "key_themes": [
+        "упорство",
+        "национальная гордость",
+        "женская сила"
+      ]
+    }
+  },
+  {
+    "title": "Blue Mountain State: The Rise of Thadland",
+    "description": "New NFL star Thad buys his old teammates' beloved frat house, renames it Thadland and throws the raunchiest, most debauched party in school history.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "teens",
+      "key_themes": [
+        "партии",
+        "друзья",
+        "собственность"
+      ]
+    }
+  },
+  {
+    "title": "Blue Planet II",
+    "description": "This sequel to the award-winning nature series \"Blue Planet\" dives beneath Earth's oceans to reveal the dazzling vistas and amazing creatures there.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "family",
+      "key_themes": [
+        "океан",
+        "море",
+        "исследования"
+      ]
+    }
+  },
+  {
+    "title": "Blue Ruin",
+    "description": "Bad news from the past unhinges vagabond Dwight Evans, sending him on a mission of bloody retribution that takes him to his childhood hometown.",
+    "analysis": {
+      "mood": "dark",
+      "target_audience": "adults",
+      "key_themes": [
+        "месть",
+        "криминал",
+        "прошлое"
+      ]
+    }
+  },
+  {
+    "title": "Blue Streak",
+    "description": "A jewel thief returns to his hiding place after a stint in jail — only to find that his diamond is buried under a newly constructed police station.",
+    "analysis": {
+      "mood": "dark",
+      "target_audience": "adults",
+      "key_themes": [
+        "криминал",
+        "обман",
+        "сокровище"
+      ]
+    }
+  },
+  {
+    "title": "Blue Valentine",
+    "description": "As Cindy and Dean muddle through their languishing marriage, they hearken back to the golden days when life was filled with possibility and romance.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "adults",
+      "key_themes": [
+        "marriage",
+        "nostalgia",
+        "romance"
+      ]
+    }
+  },
+  {
+    "title": "BluffMaster!",
+    "description": "When his girlfriend learns the truth about his murky past, a con artist is forced to examine his choices and get to the root of his real identity.",
+    "analysis": {
+      "mood": "dark",
+      "target_audience": "adults",
+      "key_themes": [
+        "обман",
+        "поиск идентичности",
+        "прошлое"
+      ]
+    }
+  },
+  {
+    "title": "Blurred Lines: Inside the Art World",
+    "description": "Artists and industry insiders shed light on the commercial forces behind the veneer of genius and glamour that often shrouds contemporary art.",
+    "analysis": {
+      "mood": "dark",
+      "target_audience": "adults",
+      "key_themes": [
+        "art",
+        "commercialization",
+        "industry"
+      ]
+    }
+  },
+  {
+    "title": "BNA",
+    "description": "Morphed into a raccoon beastman, Michiru seeks refuge, and answers, with the aid of wolf beastman Shirou inside the special zone of Anima-City.",
+    "analysis": {
+      "mood": "dark",
+      "target_audience": "adults",
+      "key_themes": [
+        "трансформация",
+        "убежище",
+        "союз"
+      ]
+    }
+  },
+  {
+    "title": "BNK48: Girls Don't Cry",
+    "description": "Members of the Thai idol girl group BNK48 open up about their experiences beyond the spotlight, their training and the nature of fame.",
+    "analysis": {
+      "mood": "neutral",
+      "target_audience": "adults",
+      "key_themes": [
+        "fame",
+        "training",
+        "behind the scenes"
+      ]
+    }
+  },
+  {
+    "title": "Bo Burnham: Make Happy",
+    "description": "Combining his trademark wit and self-deprecating humor with original music, Bo Burnham offers up his unique twist on life in this stand-up special.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "adults",
+      "key_themes": [
+        "комедия",
+        "самоирония",
+        "музыкальные номера"
+      ]
+    }
+  },
+  {
+    "title": "3 Idiots",
+    "description": "While attending one of India's premier colleges, three miserable engineering students and best friends struggle to beat the school's draconian system.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "teens",
+      "key_themes": [
+        "college life",
+        "friendship",
+        "systemic pressure"
+      ]
+    }
+  },
+  {
+    "title": "Bo Burnham: what.",
+    "description": "Left brain and right brain duke it out – and ultimately belt out a melody – in stand-up comedian Bo Burnham's quick and clever one-man show.",
+    "analysis": {
+      "mood": "neutral",
+      "target_audience": "adults",
+      "key_themes": [
+        "creativity vs. logic",
+        "inner conflict",
+        "artistic expression"
+      ]
+    }
+  },
+  {
+    "title": "Bo on the Go!",
+    "description": "Staying at home doesn't mean sitting still for energetic Bo and her little dragon friend Dezzy, who embark on amazing adventures through movement.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "kids",
+      "key_themes": [
+        "приключения",
+        "движение",
+        "дружба"
+      ]
+    }
+  },
+  {
+    "title": "Bob Lazar: Area 51 & Flying Saucers",
+    "description": "Decades ago, Bob Lazar blew the whistle on Area 51. Now he’s back to explain the alien tech he worked with, and the government's war to shut him up.",
+    "analysis": {
+      "mood": "dark",
+      "target_audience": "adults",
+      "key_themes": [
+        "конспирология",
+        "инопланетные технологии",
+        "правительственное подавление"
+      ]
+    }
+  },
+  {
+    "title": "Bob Ross: Beauty Is Everywhere",
+    "description": "\"The Joy of Painting\" host Bob Ross brings his signature wet-on-wet style to a bevy of bucolic landscape paintings celebrating the beauty of nature.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "family",
+      "key_themes": [
+        "nature",
+        "relaxation",
+        "art"
+      ]
+    }
+  },
+  {
+    "title": "Bob's Broken Sleigh",
+    "description": "An overly eager elf improves Santa's sleigh, but when he crash lands far from home, three odd critters pitch in to send him back to the North Pole.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "family",
+      "key_themes": [
+        "holiday",
+        "teamwork",
+        "adventure"
+      ]
+    }
+  },
+  {
+    "title": "Bobbi Jene",
+    "description": "This candid profile follows dancer Bobbi Jene Smith as she leaves the company of Israeli choreographer Ohad Naharin to forge her own artistic path.",
+    "analysis": {
+      "mood": "neutral",
+      "target_audience": "adults",
+      "key_themes": [
+        "dance",
+        "artistic independence",
+        "mentor relationship"
+      ]
+    }
+  },
+  {
+    "title": "Bobbleheads The Movie",
+    "description": "A team of bobbleheads band together to defend their collector’s home when uninvited relatives barge in looking to steal from his prized collection.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "family",
+      "key_themes": [
+        "teamwork",
+        "home defense",
+        "collectibles"
+      ]
+    }
+  },
+  {
+    "title": "Bobby",
+    "description": "Raj, the son of strict, wealthy parents, falls in love with Bobby, the daughter of a poor Christian fisherman – a romance his parents oppose.",
+    "analysis": {
+      "mood": "light",
+      "target_audience": "teens",
+      "key_themes": [
+        "запретная любовь",
+        "социальный конфликт",
+        "межрелигиозный роман"
+      ]
+    }
+  }
+]
